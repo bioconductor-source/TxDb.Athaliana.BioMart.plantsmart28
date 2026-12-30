@@ -1,0 +1,8 @@
+{
+  "filename": "TxDb.Athaliana.BioMart.plantsmart28_3.2.2.tar.gz",
+  "maintainer": "Bioconductor Package Maintainer <maintainer@bioconductor.org>",
+  "package": "TxDb.Athaliana.BioMart.plantsmart28",
+  "source_ver": "src/contrib/TxDb.Athaliana.BioMart.plantsmart28_3.2.2.tar.gz",
+  "url": "https://bioconductor.org/packages/devel/data/annotation/src/contrib/TxDb.Athaliana.BioMart.plantsmart28_3.2.2.tar.gz",
+  "version": "3.2.2"
+}
